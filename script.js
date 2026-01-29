@@ -30,3 +30,8 @@ guessForm.addEventListener("submit", (e) => {
 
     guessInput.value = "";
 });
+
+let attempts = 0;
+attempts++;
+attempts = 0;
+

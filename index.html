@@ -11,10 +11,6 @@
     <main>
         <h1>Guess The Number</h1>
 
-        <section id="setup">
-            <button id="startBtn">Začít hru</button>
-        </section>
-
         <section id="game" class="hidden">
             <h2>Hádej číslo</h2>
 
@@ -26,6 +22,31 @@
 
             <p id="message"></p>
         </section>
+        <section id="setup">
+            <h2>Nastavení hry</h2>
+
+            <fieldset>
+                <legend>Vyber obtížnost</legend>
+
+                <label>
+                    <input type="radio" name="difficulty" value="10" checked />
+                    1–10
+                </label>
+
+                <label>
+                    <input type="radio" name="difficulty" value="100" />
+                    1–100
+                </label>
+
+                <label>
+                    <input type="radio" name="difficulty" value="1000" />
+                    1–1000
+                </label>
+            </fieldset>
+
+            <button id="startBtn">Začít hru</button>
+        </section>
+
     </main>
 
     <script src="script.js"></script>
