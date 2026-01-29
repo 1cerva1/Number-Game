@@ -13,4 +13,33 @@ main {
 
 fieldset {
     margin-bottom: 15px;
+    padding: 10px;
+}
+
+.container {
+    max-width: 500px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h1,
+h2 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+button {
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+#game,
+#history {
+    margin-top: 20px;
 }
