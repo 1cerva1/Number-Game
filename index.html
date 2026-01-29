@@ -8,20 +8,28 @@
 </head>
 
 <body>
+    <main>
+        <h1>Guess The Number</h1>
 
-    <h1>Guess The Number</h1>
+        <section id="setup">
+            <button id="startBtn">Začít hru</button>
+        </section>
 
-    <button id="startBtn">Začít hru</button>
+        <section id="game" class="hidden">
+            <h2>Hádej číslo</h2>
 
-    <section id="game" class="hidden">
-        <form id="guessForm">
-            <input type="number" id="guessInput" />
-            <button type="submit">Hádat</button>
-        </form>
-        <p id="message"></p>
-    </section>
+            <form id="guessForm">
+                <label for="guessInput">Tvůj tip:</label>
+                <input type="number" id="guessInput" />
+                <button type="submit">Hádat</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+    </main>
 
     <script src="script.js"></script>
 </body>
+
 
 </html>
