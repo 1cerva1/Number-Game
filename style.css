@@ -19,9 +19,14 @@ fieldset {
 .container {
     max-width: 500px;
     margin: 40px auto;
-    background: white;
+    background: rgb(245, 245, 245);
     padding: 20px;
     border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.container h1 {
+    text-decoration: underline;
 }
 
 h1,
@@ -42,4 +47,11 @@ button {
 #game,
 #history {
     margin-top: 20px;
+}
+
+#guessForm {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
 }
