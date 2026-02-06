@@ -5,21 +5,60 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
 
-    <h1>Guess The Number</h1>
+    <main class="container">
+        <h1>Guess The Number</h1>
 
-    <button id="startBtn">Začít hru</button>
 
-    <section id="game" class="hidden">
-        <form id="guessForm">
-            <input type="number" id="guessInput" />
-            <button type="submit">Hádat</button>
-        </form>
-        <p id="message"></p>
-    </section>
+        <section id="setup">
+            <h2>Nastavení hry</h2>
+
+            <fieldset>
+                <legend>Vyber obtížnost</legend>
+
+                <label>
+                    <input type="radio" name="difficulty" value="10" checked />
+                    1–10
+                </label>
+
+                <label>
+                    <input type="radio" name="difficulty" value="100" />
+                    1–100
+                </label>
+
+                <label>
+                    <input type="radio" name="difficulty" value="1000" />
+                    1–1000
+                </label>
+            </fieldset>
+
+            <button id="startBtn">Začít hru</button>
+        </section>
+
+
+        <section id="game" class="hidden">
+            <h2>Hádej číslo</h2>
+
+            <form id="guessForm">
+                <label for="guessInput">Tvůj tip:</label>
+                <input type="number" id="guessInput" />
+                <button type="submit">Hádat</button>
+            </form>
+
+            <p id="message"></p>
+            <button id="restartBtn" class="hidden">Zkusit znovu</button>
+        </section>
+
+
+        <section id="history">
+            <h2>Historie her</h2>
+            <ul id="historyList"></ul>
+        </section>
+    </main>
 
     <script src="script.js"></script>
 </body>
